@@ -1,6 +1,7 @@
 services:
   backend:
-    env_file: .env
+    env_file: 
+      - .env
     build: ./backend
     ports:
       - "4000:4000" 
